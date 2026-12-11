@@ -1,4 +1,4 @@
-EBN Learning Companion
+# EBN Learning Companion
 An AI-Powered Learning Assistant for Evidence-Based Nursing Education
 Building AI course project University of Helsinki & Reaktor
 
